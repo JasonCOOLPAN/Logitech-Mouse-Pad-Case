@@ -1,4 +1,4 @@
-# Bill of Materials
+# Bill of Materials (BOM)
 
 This document lists the materials and hardware required to assemble the Minimalist Logitech Mouse Pad Case.
 
@@ -6,8 +6,8 @@ This document lists the materials and hardware required to assemble the Minimali
 
 | Item | Description | Quantity | Source |
 |---|---|---:|---|
-| 1 | 5 × 2 mm disc magnets | 24 | [![Buy Magnets on Amazon](https://img.shields.io/badge/Buy_Magnets-on_Amazon-orange?logo=amazon)](https://www.amazon.com/Magnets-Refrigerator-Neodymium-Whiteboard-Kitchen/dp/B0CCXY6WBR?th=1) |
-| 2 | 3D-printing filament (PLA or PETG) | As required | PLA or PETG from your preferred filament supplier |
+| 1 | 5 × 2 mm disc magnets | 24 | <a href="https://www.amazon.com/Magnets-Refrigerator-Neodymium-Whiteboard-Kitchen/dp/B0CCXY6WBR?th=1" target="_blank" rel="noopener noreferrer">Amazon — 5 × 2 mm Magnets</a> |
+| 2 | 3D-printing filament (PLA or PETG) | As required | Your preferred filament supplier |
 
 ## 3D-Printed Parts
 
